@@ -35,6 +35,24 @@ The PCB handles all of the wiring:
 | D0 | Switch pin 1 | Input with internal pull-up |
 | D3 | Switch pin 2 | Output held low, used as ground |
 
+Schematic:
+
+<img width="650" alt="Coasteminder schematic" src="https://cdn.hackclub.com/019f90e1-98ce-7261-9284-5b75ba0bebf4/Screenshot%202026-07-22%20at%2011.39.47%E2%80%AFAM.png" />
+
+PCB:
+
+<img width="300" alt="Coasteminder PCB routing" src="https://cdn.hackclub.com/019f90e1-8bdb-762e-9d86-7546c99a6e10/Screenshot%202026-07-22%20at%2011.45.46%E2%80%AFAM.png" /> <img width="450" alt="Coasteminder PCB with components" src="https://cdn.hackclub.com/019f90e1-8310-74d5-ae8e-906f8758b675/Screenshot%202026-07-22%20at%2011.46.00%E2%80%AFAM.png" />
+
+## 3D model
+
+Inside, with the PCB, XIAO and all four switches in place:
+
+<img width="500" alt="Coasteminder internals" src="https://cdn.hackclub.com/019f90e3-38e5-7324-a0ec-adb120b94bc2/Screenshot%202026-07-23%20at%202.30.21%E2%80%AFPM.png" />
+
+Cross-section of the full assembly:
+
+<img width="500" alt="Coasteminder cross-section" src="https://cdn.hackclub.com/019f9134-1a0e-7283-bb39-d9de89fdeb7b/Screenshot%202026-07-23%20at%203.57.14%E2%80%AFPM.png" />
+
 ## Files
 
 - `CAD/` - Fusion 360 file plus STEP and STL for the top, bottom and cover
